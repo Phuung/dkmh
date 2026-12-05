@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thời khóa biểu</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>THỜI KHÓA BIỂU</h1>
+
+
+<!-- =========================
+     KHU VỰC THỜI KHÓA BIỂU
+========================= -->
+
+<div id="scheduleContainer">
+
+    <!-- Bảng nền -->
+    <div id="schedule"></div>
+
+
+    <!-- Lớp chứa môn học -->
+    <div id="subjectLayer"></div>
+
+</div>
+
+
+<!-- =========================
+     TOOLBAR
+========================= -->
+
+<div id="toolbar">
+
+    <button id="addSubject">
+        + Thêm môn học
+    </button>
+
+</div>
+
+
+
+<!-- =========================
+     PANEL CHỈNH SỬA
+========================= -->
+
+<div id="editor">
+
+
+    <h2>
+        Chỉnh sửa môn học
+    </h2>
+
+
+    <div id="emptyEditor">
+
+        Chưa chọn môn học
+
+    </div>
+
+
+
+    <div id="editorContent">
+
+
+        <label>
+            Tên môn học
+        </label>
+
+
+        <input
+            id="subjectName"
+            type="text"
+        >
+
+
+
+        <label>
+            Màu sắc
+        </label>
+
+
+        <input
+            id="subjectColor"
+            type="color"
+        >
+
+
+
+        <label>
+            Số tiết
+        </label>
+
+
+        <select id="subjectSpan">
+
+            <option value="1">
+                1 tiết
+            </option>
+
+            <option value="2">
+                2 tiết
+            </option>
+
+            <option value="3">
+                3 tiết
+            </option>
+
+            <option value="4">
+                4 tiết
+            </option>
+
+            <option value="5">
+                5 tiết
+            </option>
+
+        </select>
+
+
+
+        <button id="deleteSubject">
+
+            Xóa môn học
+
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

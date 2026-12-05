@@ -1,0 +1,454 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+
+    box-sizing:border-box;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+}
+
+
+body{
+
+    margin:30px;
+
+    background:#f5f5f5;
+
+}
+
+
+
+/* =========================
+   TITLE
+========================= */
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* =========================
+   SCHEDULE CONTAINER
+========================= */
+
+#scheduleContainer{
+
+    position:relative;
+
+    width:1020px;
+
+    height:725px;
+
+    margin:auto;
+
+}
+
+
+
+/* =========================
+   GRID BẢNG
+========================= */
+
+#schedule{
+
+    display:grid;
+
+
+    grid-template-columns:
+
+        80px
+        repeat(7,120px)
+        100px;
+
+
+    grid-template-rows:
+
+        50px
+        repeat(15,45px);
+
+
+
+    width:1020px;
+
+    height:725px;
+
+
+    background:white;
+
+
+    border:2px solid #333;
+
+}
+
+
+
+/* =========================
+   Ô TRONG BẢNG
+========================= */
+
+.cell{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    border-right:
+
+        2px solid #444;
+
+
+    border-bottom:
+
+        1px solid #ddd;
+
+
+    font-size:15px;
+
+}
+
+
+
+/* Header */
+
+.header{
+
+    font-weight:bold;
+
+
+    border-bottom:
+
+        3px solid black;
+
+
+    background:#fff;
+
+}
+
+
+
+/* Cột cuối */
+
+.last-col{
+
+    border-right:none;
+
+}
+
+
+
+/* Hàng cuối */
+
+.last-row{
+
+    border-bottom:none;
+
+}
+
+
+
+/* Cột tiết + thời gian */
+
+.side{
+
+    font-weight:bold;
+
+}
+
+
+.gray1{
+
+    background:#eeeeee;
+
+}
+
+
+.gray2{
+
+    background:#dcdcdc;
+
+}
+
+
+
+
+
+/* =========================
+   SUBJECT LAYER
+========================= */
+
+
+#subjectLayer{
+
+    position:absolute;
+
+    inset:0;
+
+}
+
+
+
+/* =========================
+   SUBJECT CARD
+========================= */
+
+
+.subject{
+
+    position:absolute;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    padding:5px;
+
+
+    text-align:center;
+
+
+    color:white;
+
+
+    font-weight:bold;
+
+
+    border-radius:8px;
+
+
+    cursor:grab;
+
+
+    user-select:none;
+
+
+    box-shadow:
+
+        0 3px 8px rgba(0,0,0,.25);
+
+
+    z-index:10;
+
+
+}
+
+
+
+.subject.dragging{
+
+    cursor:grabbing;
+
+
+    opacity:.85;
+
+
+}
+
+
+
+
+
+/* =========================
+   TOOLBAR
+========================= */
+
+
+#toolbar{
+
+    text-align:center;
+
+    margin:25px;
+
+}
+
+
+
+#addSubject{
+
+    padding:10px 20px;
+
+
+    font-size:16px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+/* =========================
+   EDITOR PANEL
+========================= */
+
+
+#editor{
+
+    width:1020px;
+
+
+    margin:30px auto;
+
+
+    background:white;
+
+
+    border:2px solid #ccc;
+
+
+    border-radius:10px;
+
+
+    padding:20px;
+
+
+}
+
+
+
+#editor h2{
+
+    margin-bottom:20px;
+
+}
+
+
+
+#emptyEditor{
+
+
+    text-align:center;
+
+
+    color:#777;
+
+
+    padding:30px;
+
+}
+
+
+
+#editorContent{
+
+
+    display:none;
+
+}
+
+
+
+
+#editor label{
+
+
+    display:block;
+
+
+    font-weight:bold;
+
+
+    margin-top:15px;
+
+
+    margin-bottom:5px;
+
+
+}
+
+
+
+#subjectName{
+
+
+    width:100%;
+
+
+    padding:8px;
+
+
+    font-size:16px;
+
+
+}
+
+
+
+#subjectColor{
+
+
+    width:80px;
+
+
+    height:40px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+#subjectSpan{
+
+
+    width:150px;
+
+
+    padding:8px;
+
+
+    font-size:15px;
+
+
+}
+
+
+
+#deleteSubject{
+
+
+    margin-top:25px;
+
+
+    padding:10px 20px;
+
+
+    border:none;
+
+
+    border-radius:6px;
+
+
+    background:#d32f2f;
+
+
+    color:white;
+
+
+    cursor:pointer;
+
+
+    font-size:15px;
+
+
+}
